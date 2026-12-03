@@ -1,0 +1,6 @@
+[Unit]
+Description=Verifica atualizacoes do flatpak
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/arch-update-flatpak.sh
