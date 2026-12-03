@@ -3,4 +3,4 @@ Description=Verifica atualizacoes do aur
 
 [Service]
 Type=oneshot
-ExecStart=%h/.local/bin/arch-update-aur.sh
+ExecStart=/usr/local/bin/arch-update-aur.sh

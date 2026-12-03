@@ -3,4 +3,4 @@ Description=Verifica atualizacoes do pacman
 
 [Service]
 Type=oneshot
-ExecStart=%h/.local/bin/arch-update-pacman.sh
+ExecStart=/usr/local/bin/arch-update-pacman.sh
